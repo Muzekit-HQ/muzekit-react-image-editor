@@ -198,6 +198,7 @@ Ship the static build to any host (Netlify, Vercel, S3 and CloudFront) and keep 
 - [JavaScript Image Editor](https://github.com/Muzekit-HQ/muzekit-javascript-image-editor)
 - [Angular Image Editor](https://github.com/Muzekit-HQ/muzekit-angular-image-editor)
 - [Next.js Image Editor](https://github.com/Muzekit-HQ/muzekit-nextjs-image-editor)
+- [React Video Editor](https://github.com/Muzekit-HQ/muzekit-react-video-editor)
 - [Every Muzekit starter](https://github.com/Muzekit-HQ/muzekit-starters): Vue, Laravel, Rails, Django, Go and more.
 - [Framework guides](https://muzekit.com/docs/examples) in the Muzekit docs.
 
