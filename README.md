@@ -76,17 +76,7 @@ With the [Muzekit MCP server](https://muzekit.com/docs/mcp) connected, your agen
 
 ## How it works
 
-```mermaid
-sequenceDiagram
-  participant B as Browser
-  participant S as Your server
-  participant M as Muzekit
-  B->>S: POST /api/muzekit-session
-  S->>M: POST /v1/sessions (secret key, your user's id)
-  M-->>S: client_secret
-  S-->>B: client_secret
-  B->>M: Muzekit.mount() opens the editor
-```
+![How it works: 1. the page posts to /api/muzekit-session on your server; 2. your server calls POST /v1/sessions with your secret key and your user's id; 3. Muzekit returns a short-lived client_secret; 4. your server passes it to the page; 5. Muzekit.mount() opens the editor for your user.](.github/images/how-it-works.webp)
 
 The component loads the SDK script once, mounts the editor into a div it holds with `useRef`, and destroys it when it unmounts. Nothing secret is in the bundle: every `VITE_` variable is public, so the key must never be one. The backend route reads the signed-in user from your session or JWT before calling Muzekit.
 
